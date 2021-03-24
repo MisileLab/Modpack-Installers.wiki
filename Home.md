@@ -1,1 +1,1 @@
-Welcome to the Modpack-Installers wiki!
+[Supporting Modpack List](https://github.com/MisileLab/Modpack-Installers/wiki/Supporting-Modpack-List)
